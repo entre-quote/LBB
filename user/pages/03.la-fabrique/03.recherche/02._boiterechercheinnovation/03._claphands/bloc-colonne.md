@@ -1,0 +1,16 @@
+---
+title: 'Rencontre du 9 juin 2023'
+media_order: Erasmus+.png
+position: left
+bloctype: text
+---
+
+![LaBulleBleue-Colloque-Diversite-Spectacle-Europe-09-juin-2023](LaBulleBleue-Colloque-Diversite-Spectacle-Europe-09-juin-2023.jpg)
+
+#### RENCONTRE DU 9 JUIN 2023 : CONSTRUIRE LA DIVERSITÉ SUR LES SCÈNES D'EUROPE
+**A l’occasion de la création du diptyque La Tempête / Le Songe d’une nuit d’été such stuff as dreams, La Bulle Bleue a organisé vendredi 9 juin 2023 au Théâtre des 13 vents, à Montpellier, une rencontre professionnelle autour des enjeux d’inclusion et de diversité sur les scènes d’Europe. Deux axes majeurs ont été discutés et travaillés : la production et circulation des œuvres / l’accès à la formation et à l’emploi pour les artistes en situation de handicap**.
+La rencontre a réuni une soixantaine de professionnels, artistes, opérateurs culturels et sociaux et chercheurs, de plusieurs pays, accompagnant des expériences scéniques incluant des professionnels en situation de handicap. Après la présentation du second rapport Time to act par ses auteurs (On the move pour le British Council), deux thèmes considérés prioritaires ont été abordés : la production et circulation des œuvres et l’accès à la formation et à l’emploi pour les artistes en situation de handicap.
+Delphine Maurel, directrice de La Bulle Bleue, et les équipes de La Bulle Bleue, ont ainsi accueilli Claire Fita (vice-présidente de la Région Occitanie-Pyrénées / Méditerranée en charge de la Culture et Vice-Présidente de l’association Montpellier 2028), Jordi Baltà Portolés (On the Move, pour le rapport commissionné par le British Council / projet européen, Europe Beyond Access), Marie Le Sourd (secrétaire générale d’On the Move, Belgique), Isabelle Collard (Théâtre national Wallonie-Bruxelles, Belgique), Clément Papachristou (chorégraphe et metteur en scène, Bruxelles), Thierry Séguin (directeur du Centre National pour la Création Adaptée, Morlaix), Marie-Pia Bureau (directrice de l’Office national de diffusion artistique (ONDA), Laura Besch et Nicole Hummel (directrices artistiques de la compagnie Thikwa, Berlin), Nathalie Garraud (metteure en scène et codirectrice du Théâtre des 13 vents, Centre Dramatique National de Montpellier), Marie Lamachère (Cie //Interstices, artiste associée à La Bulle Bleue de 2019 à 2023), Lise Lendais (codirectrice du STUDIO Film und Bühne à Vienne et autrice de l'ouvrage Placement libre, LE STUDIO Editions), Helena Świegocka (Directrice des publics, Nowy Teatr, Varsovie, Pologne), Odile Le Borgne (Cyclorama et Directrice de l’École Européenne Supérieure d’Art de Bretagne, Rennes),
+
+###### Cette rencontre a été organisée par La Bulle Bleue / ADPEP34 en partenariat avec le British Council, le Centre National pour la Création Adaptée (CNCA), Cyclorama, Occitanie en scène, l’Office National de Diffusion Artistique (ONDA), On the Move, Le Printemps des Comédiens et le Théâtre des 13 vents - Centre Dramatique National Montpellier. Avec le soutien de Montpellier capitale européenne de la Culture 2028.
+ 

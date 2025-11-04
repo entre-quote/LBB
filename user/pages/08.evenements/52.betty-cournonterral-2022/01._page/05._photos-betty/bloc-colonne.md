@@ -1,0 +1,14 @@
+---
+media_order: 'BETTYDEVENUEBOOP-photoMarcGINOT_680pix_MG1_5845.JPG,BETTYDEVENUEBOOP-photoMARCGINOT_680pix_5770.jpg,BETTYDEVENUEBOOP-INTERSTICESetLABULLEBLEUE-photoMarcGINOT_680px.jpg'
+position: left
+bloctype: text
+title: 'Photos betty'
+---
+
+![](BETTYDEVENUEBOOP-photoMarcGINOT_680pix_MG1_5845.JPG)
+
+![](BETTYDEVENUEBOOP-photoMARCGINOT_680pix_5770.jpg)
+
+![](BETTYDEVENUEBOOP-INTERSTICESetLABULLEBLEUE-photoMarcGINOT_680px.jpg)
+
+Photos Marc Ginot

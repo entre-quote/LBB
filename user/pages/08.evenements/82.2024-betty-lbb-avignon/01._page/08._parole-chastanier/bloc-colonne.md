@@ -1,0 +1,11 @@
+---
+title: 'Parole Chastanier'
+position: left
+bloctype: text
+---
+
+### Parole d'autrice
+"L’écriture de cette pièce jeune public est nourrie d’un long travail documentaire sur l’animal et le chien en particulier, ainsi que d’entretiens et de temps partagés depuis des années avec des maîtres-chiens sans-papiers. J’ai eu envie d’interroger à travers cette histoire, qui emprunte autant au drame à stations qu’à la fable documentaire, nos attachements aux animaux, les politiques d’hospitalité qui régissent nos relations aux vivants - humains et non-humains -, la façon dont nous les regardons et dont ils nous regardent. L’enfant le sait lui : l’animal a quelque chose à nous apprendre sur comment nous vivons et comment nous pourrions vivre. La marionnette, elle, nous le rend sensible : la frontière entre l’animé et l’inanimé est poreuse, précaire et à interroger sans cesse". 
+**Barbara Métais-Chastanier, janvier 2020**
+
+> Barbara Métais-Chastanier est autrice et dramaturge. Elle est artiste associée à L’empreinte, Scène nationale de Brive-Tulle et a signé l’écriture, la dramaturgie et la conception d’une dizaine de spectacles et de pièces qui ont été présentés en France comme à l’étranger. Elle a collaboré ces dernières années avec Gwenael Morin, Noëlle Renaude, Olivier Coulon Jablonka, Camille Decourtye et Blaï Mateu Trias de la compagnie Baro d’Evel, Keti Irubetagoyena et Marie Lamachère. Elle a dirigé de nombreux stages, workshops, ateliers d’écriture ou de mise en scène (Conservatoire national supérieur d’Art dramatique de Paris, ENS de Lyon, Comédie de Saint-Étienne…). Autour de la recherche-création, des écritures du réel et des dramaturgies documentaires, elle a publié de nombreux articles dans la revue Agôn, dont elle a été l’un des membres fondateurs, mais aussi dans Libération, Europe, Horizons/Théâtre ainsi que dans des ouvrages collectifs. Formée à l’École Normale supérieure de Lyon, elle est également maîtresse de conférences en Littérature française contemporaine et arts à l’Université Champollion à Albi.

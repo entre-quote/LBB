@@ -1,0 +1,10 @@
+---
+bloctype: border
+title: 'Rejoignez l''équipe !'
+published: false
+media_order: 'offre d''emploi MA traiteur2.pdf,La Bulle Bleue Esat - Fabrique artistique recherche sonsa Directeur(trice) adjoint(e) Montpellier Détails et candidatures uniquement sur www.labullebleue.fr (2).png,La Bulle Bleue Esat - Fabrique artistique recherche sonsa Moniteurmonitrice d’atelier -Cuisiniercuisinière service traiteur CDI Temps plein Détails, candidatures uniquement sur www.labullebleue.fr (1).png'
+---
+
+[![La%20Bulle%20Bleue%20Esat%20-%20Fabrique%20artistique%20recherche%20sonsa%20Moniteurmonitrice%20d%E2%80%99atelier%20-Cuisiniercuisini%C3%A8re%20service%20traiteur%20CDI%20Temps%20plein%20D%C3%A9tails,%20candidatures%20uniquement%20sur%20www.labullebleue.fr%20%281%29](La%20Bulle%20Bleue%20Esat%20-%20Fabrique%20artistique%20recherche%20sonsa%20Moniteurmonitrice%20d%E2%80%99atelier%20-Cuisiniercuisini%C3%A8re%20service%20traiteur%20CDI%20Temps%20plein%20D%C3%A9tails,%20candidatures%20uniquement%20sur%20www.labullebleue.fr%20%281%29.png "La%20Bulle%20Bleue%20Esat%20-%20Fabrique%20artistique%20recherche%20sonsa%20Moniteurmonitrice%20d%E2%80%99atelier%20-Cuisiniercuisini%C3%A8re%20service%20traiteur%20CDI%20Temps%20plein%20D%C3%A9tails,%20candidatures%20uniquement%20sur%20www.labullebleue.fr%20%281%29")](https://adpep34.com/poste/directeur-h-f-2/)
+
+[![La%20Bulle%20Bleue%20Esat%20-%20Fabrique%20artistique%20recherche%20sonsa%20Directeur%28trice%29%20adjoint%28e%29%20Montpellier%20D%C3%A9tails%20et%20candidatures%20uniquement%20sur%20www.labullebleue.fr%20%282%29](La%20Bulle%20Bleue%20Esat%20-%20Fabrique%20artistique%20recherche%20sonsa%20Directeur%28trice%29%20adjoint%28e%29%20Montpellier%20D%C3%A9tails%20et%20candidatures%20uniquement%20sur%20www.labullebleue.fr%20%282%29.png "La%20Bulle%20Bleue%20Esat%20-%20Fabrique%20artistique%20recherche%20sonsa%20Directeur%28trice%29%20adjoint%28e%29%20Montpellier%20D%C3%A9tails%20et%20candidatures%20uniquement%20sur%20www.labullebleue.fr%20%282%29")](offre%20d'emploi%20MA%20traiteur2.pdf)
